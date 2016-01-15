@@ -9,7 +9,7 @@
 
     - Webdesign
     - neue Website www.sammlungen.hu-berlin.de
-    - neue Website www.lautarchive.hu-berlin.de (evtl. als Unterseite zum Sammlungsportal gedacht)
+    - neue Website www.lautarchiv.hu-berlin.de (evtl. als Unterseite zum Sammlungsportal gedacht)
 
     > requests werden user spezifisch verarbeitet
     django frontend context
