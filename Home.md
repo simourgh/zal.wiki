@@ -1,1 +1,9 @@
-Welcome to the zal wiki!
+# Zāl Scientific Collections Digitalisation Toolset
+
+- Python
+- Django-based
+
+- [[Components]]
+- [[Basic Roadmap|Roadmap]]
+- [[Outcome]]
+
