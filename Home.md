@@ -2,8 +2,3 @@
 
 - Python
 - Django-based
-
-- [[Components]]
-- [[Basic Roadmap|Roadmap]]
-- [[Outcome]]
-
